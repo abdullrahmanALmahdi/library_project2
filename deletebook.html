@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>حذف كتاب</title>
+
+  <style>
+    body {
+      background-color: #e9ecef;
+      direction: rtl;
+    }
+
+    form {
+      background: white;
+      width: 300px;
+      margin: 100px auto;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    input[type="text"] {
+      width: 90%;
+      padding: 8px;
+      margin-top: 10px;
+      border: 2px solid #2c63e5;
+      border-radius: 8px;
+    }
+
+    input[type="submit"] {
+      margin-top: 15px;
+      padding: 8px 25px;
+      background-color: #2c63e5;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #1f4fc7;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <form method="POST" action="delete_bookPHP.php">
+    <label>اسم الكتاب</label>
+    <input type="text" name="namesBook" placeholder="أدخل اسم الكتاب">
+    <br>
+    <input type="submit" value="حذف كتاب">
+  </form>
+
+</body>
+</html>
